@@ -1,0 +1,28 @@
+{
+  "name": "evolve-agent",
+  "version": "1.0.0",
+  "description": "Build agents that improve their own prompts through automated iteration and testing",
+  "main": "scripts/evolve-agent.js",
+  "bin": {
+    "evolve-agent": "scripts/evolve-agent.js"
+  },
+  "scripts": {
+    "test": "node scripts/evolve-agent.js --agent examples/math-agent.js --task-file examples/math-test-cases.js --iterations 2 --runs-per-iteration 3"
+  },
+  "keywords": [
+    "agent",
+    "evolution",
+    "prompt-optimization",
+    "autonomous",
+    "claude",
+    "ai"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.27.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

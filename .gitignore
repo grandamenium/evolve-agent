@@ -1,0 +1,12 @@
+node_modules/
+npm-debug.log
+*.log
+.DS_Store
+evolution-results/
+evolution-log.json
+prompts-by-cycle.txt
+final-prompt.txt
+.env
+.env.local
+dist/
+build/
